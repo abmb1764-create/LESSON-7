@@ -1,0 +1,7 @@
+x=5
+z=x<<1
+print("5<<1 is equal to", z)
+
+y=3
+n=y>>1
+print("3>>1 is equal to", n)
